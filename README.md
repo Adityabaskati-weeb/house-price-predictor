@@ -6,7 +6,7 @@ This project focuses on building a machine learning model to predict house price
 
 First, the required libraries like NumPy, Pandas, Matplotlib, and Scikit-learn are imported. These help with data handling, visualization, and building machine learning models.
 
--The dataset is then loaded and explored. This step includes checking for missing values, understanding the data types, and getting a general idea of how the features are distributed.
+- The dataset is then loaded and explored. This step includes checking for missing values, understanding the data types, and getting a general idea of how the features are distributed.
 
 After that, the data is cleaned and prepared. Missing values are handled, categorical variables are encoded, and numerical features are scaled. A preprocessing pipeline is used so that all these steps are applied consistently.
 
